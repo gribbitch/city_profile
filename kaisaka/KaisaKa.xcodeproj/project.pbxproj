@@ -1,0 +1,560 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		293F82302F26401400975BF7 /* kaisakaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F822F2F26401400975BF7 /* kaisakaApp.swift */; };
+		293F82AD2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F829C2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBoldItalic.otf */; };
+		293F82AF2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-BoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F82902F2640AA00975BF7 /* AtkinsonHyperlegibleNext-BoldItalic.otf */; };
+		293F82B12F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F82992F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Regular.otf */; };
+		293F82B22F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F828F2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Bold.otf */; };
+		293F82B52F2640AA00975BF7 /* AtkinsonHyperlegibleNext-RegularItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F829A2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-RegularItalic.otf */; };
+		293F82B62F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 293F829B2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBold.otf */; };
+		293F82BE2F2640AA00975BF7 /* Gradients.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F82A72F2640AA00975BF7 /* Gradients.swift */; };
+		293F82BF2F2640AA00975BF7 /* CardButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F82A62F2640AA00975BF7 /* CardButtonStyle.swift */; };
+		293F82CB2F2640AA00975BF7 /* TextInputStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F82A82F2640AA00975BF7 /* TextInputStyle.swift */; };
+		293F82D12F2640AA00975BF7 /* AppFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F828E2F2640AA00975BF7 /* AppFont.swift */; };
+		293F82D22F2640AA00975BF7 /* TextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F82A92F2640AA00975BF7 /* TextStyle.swift */; };
+		293F82D32F2640AA00975BF7 /* ButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293F82A52F2640AA00975BF7 /* ButtonStyle.swift */; };
+		29DE30792F5958AA003E8DA5 /* CityProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DE30782F595879003E8DA5 /* CityProfileView.swift */; };
+		29DE307A2F5958B0003E8DA5 /* CityProfileSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DE30772F59585F003E8DA5 /* CityProfileSection.swift */; };
+		29DE307B2F5958B4003E8DA5 /* CityProfileGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DE30762F595849003E8DA5 /* CityProfileGroup.swift */; };
+		29E823392F4302A80004B6E3 /* ColorText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E823382F4302A60004B6E3 /* ColorText.swift */; };
+		29FE35002F263B04008E5844 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 29FE34B62F263B04008E5844 /* Assets.xcassets */; };
+		61D9FFEF2F2A1F4E00B8A327 /* Color+HexValueInitializer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D9FFEE2F2A1F3D00B8A327 /* Color+HexValueInitializer.swift */; };
+		9658CF602F5162D900E4FC5B /* GooglePlaces in Frameworks */ = {isa = PBXBuildFile; productRef = 9658CF5F2F5162D900E4FC5B /* GooglePlaces */; };
+		9658CF622F5162D900E4FC5B /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9658CF612F5162D900E4FC5B /* GooglePlacesSwift */; };
+		9681A3142F21DAFB009FA63A /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 9681A3132F21DAFB009FA63A /* GoogleMaps */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		293F822F2F26401400975BF7 /* kaisakaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = kaisakaApp.swift; sourceTree = "<group>"; };
+		293F828E2F2640AA00975BF7 /* AppFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFont.swift; sourceTree = "<group>"; };
+		293F828F2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-Bold.otf"; sourceTree = "<group>"; };
+		293F82902F2640AA00975BF7 /* AtkinsonHyperlegibleNext-BoldItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-BoldItalic.otf"; sourceTree = "<group>"; };
+		293F82992F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-Regular.otf"; sourceTree = "<group>"; };
+		293F829A2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-RegularItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-RegularItalic.otf"; sourceTree = "<group>"; };
+		293F829B2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-SemiBold.otf"; sourceTree = "<group>"; };
+		293F829C2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBoldItalic.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AtkinsonHyperlegibleNext-SemiBoldItalic.otf"; sourceTree = "<group>"; };
+		293F82A52F2640AA00975BF7 /* ButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonStyle.swift; sourceTree = "<group>"; };
+		293F82A62F2640AA00975BF7 /* CardButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardButtonStyle.swift; sourceTree = "<group>"; };
+		293F82A72F2640AA00975BF7 /* Gradients.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gradients.swift; sourceTree = "<group>"; };
+		293F82A82F2640AA00975BF7 /* TextInputStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInputStyle.swift; sourceTree = "<group>"; };
+		293F82A92F2640AA00975BF7 /* TextStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStyle.swift; sourceTree = "<group>"; };
+		29D0ED782F0CE27800733B65 /* kaisaka.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = kaisaka.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		29DE30762F595849003E8DA5 /* CityProfileGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityProfileGroup.swift; sourceTree = "<group>"; };
+		29DE30772F59585F003E8DA5 /* CityProfileSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityProfileSection.swift; sourceTree = "<group>"; };
+		29DE30782F595879003E8DA5 /* CityProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityProfileView.swift; sourceTree = "<group>"; };
+		29E823382F4302A60004B6E3 /* ColorText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorText.swift; sourceTree = "<group>"; };
+		29FE34B62F263B04008E5844 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		29FE34B82F263B04008E5844 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		61D9FFEE2F2A1F3D00B8A327 /* Color+HexValueInitializer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+HexValueInitializer.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		29DE30802F595995003E8DA5 /* Exceptions for "Resources" folder in "kaisaka" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				city_profile.json,
+			);
+			target = 29D0ED772F0CE27800733B65 /* kaisaka */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		29DE307C2F595963003E8DA5 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				29DE30802F595995003E8DA5 /* Exceptions for "Resources" folder in "kaisaka" target */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		29D0ED752F0CE27800733B65 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9681A3142F21DAFB009FA63A /* GoogleMaps in Frameworks */,
+				9658CF602F5162D900E4FC5B /* GooglePlaces in Frameworks */,
+				9658CF622F5162D900E4FC5B /* GooglePlacesSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		293F829D2F2640AA00975BF7 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				293F828E2F2640AA00975BF7 /* AppFont.swift */,
+				293F828F2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Bold.otf */,
+				293F82902F2640AA00975BF7 /* AtkinsonHyperlegibleNext-BoldItalic.otf */,
+				293F82992F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Regular.otf */,
+				293F829A2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-RegularItalic.otf */,
+				293F829B2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBold.otf */,
+				293F829C2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBoldItalic.otf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		293F82AA2F2640AA00975BF7 /* Styles */ = {
+			isa = PBXGroup;
+			children = (
+				293F82A52F2640AA00975BF7 /* ButtonStyle.swift */,
+				293F82A62F2640AA00975BF7 /* CardButtonStyle.swift */,
+				293F82A72F2640AA00975BF7 /* Gradients.swift */,
+				293F82A82F2640AA00975BF7 /* TextInputStyle.swift */,
+				293F82A92F2640AA00975BF7 /* TextStyle.swift */,
+			);
+			path = Styles;
+			sourceTree = "<group>";
+		};
+		293F82AC2F2640AA00975BF7 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				29E823382F4302A60004B6E3 /* ColorText.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		29D0ED6F2F0CE27800733B65 = {
+			isa = PBXGroup;
+			children = (
+				29DE307C2F595963003E8DA5 /* Resources */,
+				29FE34B92F263B04008E5844 /* kaisaka */,
+				29D0ED792F0CE27800733B65 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		29D0ED792F0CE27800733B65 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				29D0ED782F0CE27800733B65 /* kaisaka.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29DE30732F595819003E8DA5 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				29DE30742F59581E003E8DA5 /* CityProfile */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		29DE30742F59581E003E8DA5 /* CityProfile */ = {
+			isa = PBXGroup;
+			children = (
+				29DE30782F595879003E8DA5 /* CityProfileView.swift */,
+				29DE30772F59585F003E8DA5 /* CityProfileSection.swift */,
+				29DE30762F595849003E8DA5 /* CityProfileGroup.swift */,
+			);
+			path = CityProfile;
+			sourceTree = "<group>";
+		};
+		29FE34622F263B04008E5844 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				293F822F2F26401400975BF7 /* kaisakaApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		29FE34B52F263B04008E5844 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				61D9FFED2F2A1F2D00B8A327 /* Colors */,
+				293F829D2F2640AA00975BF7 /* Fonts */,
+				293F82AA2F2640AA00975BF7 /* Styles */,
+				293F82AC2F2640AA00975BF7 /* Utilities */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		29FE34B92F263B04008E5844 /* kaisaka */ = {
+			isa = PBXGroup;
+			children = (
+				29FE34B82F263B04008E5844 /* Info.plist */,
+				29FE34B62F263B04008E5844 /* Assets.xcassets */,
+				29FE34622F263B04008E5844 /* App */,
+				29DE30732F595819003E8DA5 /* Modules */,
+				29FE34B52F263B04008E5844 /* Shared */,
+			);
+			path = kaisaka;
+			sourceTree = "<group>";
+		};
+		61D9FFED2F2A1F2D00B8A327 /* Colors */ = {
+			isa = PBXGroup;
+			children = (
+				61D9FFEE2F2A1F3D00B8A327 /* Color+HexValueInitializer.swift */,
+			);
+			path = Colors;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		29D0ED772F0CE27800733B65 /* kaisaka */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29D0ED832F0CE27900733B65 /* Build configuration list for PBXNativeTarget "kaisaka" */;
+			buildPhases = (
+				29D0ED742F0CE27800733B65 /* Sources */,
+				29D0ED752F0CE27800733B65 /* Frameworks */,
+				29D0ED762F0CE27800733B65 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = kaisaka;
+			packageProductDependencies = (
+				9681A3132F21DAFB009FA63A /* GoogleMaps */,
+				9658CF5F2F5162D900E4FC5B /* GooglePlaces */,
+				9658CF612F5162D900E4FC5B /* GooglePlacesSwift */,
+			);
+			productName = kaisaka;
+			productReference = 29D0ED782F0CE27800733B65 /* kaisaka.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29D0ED702F0CE27800733B65 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					29D0ED772F0CE27800733B65 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 29D0ED732F0CE27800733B65 /* Build configuration list for PBXProject "KaisaKa" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 29D0ED6F2F0CE27800733B65;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9681A3122F21DAFB009FA63A /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
+				9658CF5E2F5162D900E4FC5B /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 29D0ED792F0CE27800733B65 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29D0ED772F0CE27800733B65 /* kaisaka */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		29D0ED762F0CE27800733B65 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				293F82AD2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBoldItalic.otf in Resources */,
+				293F82AF2F2640AA00975BF7 /* AtkinsonHyperlegibleNext-BoldItalic.otf in Resources */,
+				293F82B12F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Regular.otf in Resources */,
+				293F82B22F2640AA00975BF7 /* AtkinsonHyperlegibleNext-Bold.otf in Resources */,
+				293F82B52F2640AA00975BF7 /* AtkinsonHyperlegibleNext-RegularItalic.otf in Resources */,
+				293F82B62F2640AA00975BF7 /* AtkinsonHyperlegibleNext-SemiBold.otf in Resources */,
+				29FE35002F263B04008E5844 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		29D0ED742F0CE27800733B65 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				293F82302F26401400975BF7 /* kaisakaApp.swift in Sources */,
+				293F82BE2F2640AA00975BF7 /* Gradients.swift in Sources */,
+				29E823392F4302A80004B6E3 /* ColorText.swift in Sources */,
+				293F82BF2F2640AA00975BF7 /* CardButtonStyle.swift in Sources */,
+				29DE307B2F5958B4003E8DA5 /* CityProfileGroup.swift in Sources */,
+				29DE307A2F5958B0003E8DA5 /* CityProfileSection.swift in Sources */,
+				61D9FFEF2F2A1F4E00B8A327 /* Color+HexValueInitializer.swift in Sources */,
+				29DE30792F5958AA003E8DA5 /* CityProfileView.swift in Sources */,
+				293F82CB2F2640AA00975BF7 /* TextInputStyle.swift in Sources */,
+				293F82D12F2640AA00975BF7 /* AppFont.swift in Sources */,
+				293F82D22F2640AA00975BF7 /* TextStyle.swift in Sources */,
+				293F82D32F2640AA00975BF7 /* ButtonStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		29D0ED812F0CE27900733B65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		29D0ED822F0CE27900733B65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		29D0ED842F0CE27900733B65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P2XCKL578X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = kaisaka/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KaisaKa;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location access helps us pinpoint the exact spot on the map.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photo library access helps us upload images from your gallery.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.akkord.kaisaka;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		29D0ED852F0CE27900733B65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P2XCKL578X;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = kaisaka/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = KaisaKa;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location access helps us pinpoint the exact spot on the map.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Photo library access helps us upload images from your gallery.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.akkord.kaisaka;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		29D0ED732F0CE27800733B65 /* Build configuration list for PBXProject "KaisaKa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29D0ED812F0CE27900733B65 /* Debug */,
+				29D0ED822F0CE27900733B65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		29D0ED832F0CE27900733B65 /* Build configuration list for PBXNativeTarget "kaisaka" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29D0ED842F0CE27900733B65 /* Debug */,
+				29D0ED852F0CE27900733B65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9658CF5E2F5162D900E4FC5B /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.10.0;
+			};
+		};
+		9681A3122F21DAFB009FA63A /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9658CF5F2F5162D900E4FC5B /* GooglePlaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9658CF5E2F5162D900E4FC5B /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlaces;
+		};
+		9658CF612F5162D900E4FC5B /* GooglePlacesSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9658CF5E2F5162D900E4FC5B /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlacesSwift;
+		};
+		9681A3132F21DAFB009FA63A /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9681A3122F21DAFB009FA63A /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 29D0ED702F0CE27800733B65 /* Project object */;
+}

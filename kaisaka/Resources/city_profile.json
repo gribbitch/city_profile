@@ -1,0 +1,623 @@
+[
+    {
+        "title": "City General Information",
+        "sections": [
+            {
+                "title": "Brief Historical Background",
+                "summary": "Traces the city's roots and key turning points that shaped its culture, governance, and growth.",
+                "image": "iconPlumaAndPaper",
+                "cards": [
+                    {
+                        "title": "Brief Historical Background",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "From its humble beginnings as a small native settlement along the banks of a river, Santiago City has undergone a remarkable transformation. It evolved into a Pueblo, later reverting to a barangay of Echague, before becoming a full-fledged municipality in 1910. In 1994, Santiago achieved a historic milestone, attaining the status of an Independent Component City. Although it was reclassified as a Component City in 1998, a landmark Supreme Court decision restored its status as an Independent Component City, cementing its unique place in Philippine governance."
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "Santiago’s economic growth traces back to the Spanish and American periods, when the Cagayan River served as a crucial migration and trading route. This waterway provided a foundation for the city’s flourishing economy, connecting it to regional markets and fostering vibrant commerce."
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "In the post-war period, reparations for war damages paved the way for significant infrastructure development. The construction of the Pan American Highway, which includes the iconic steel-arch Calao Bridge, marked a pivotal step in the city's modernization."
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "Santiago City’s geographical centrality has been instrumental in its economic success. Positioned at the nexus of major towns and provinces in Region II, as well as neighboring regions, it has become the region’s fastest-growing economy. The city’s strategic location and convergence of three major roads in its urban area have shaped its evolution into a thriving commercial hub."
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "Sustaining to be the lead Investment Hub of the North, evolving to be the Smart City in the Region, blossoming to be the Green City in the Valley, advancing to be the Center for Human Excellence, and championing as Stewards of Good Local Governance in the Philippines, the City envisions to be Resilient, Innovative, Sustainable and Equitable City by 2030."
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Vision and Mission",
+                "summary": "Defines the city’s shared aspirations and the principles guiding local development and public service.",
+                "image": "iconTargetArrow",
+                "cards": [
+                    {
+                        "title": "Vision",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "value": { "text": "United in spirit to live a resilient, comfortable, and secured life," },
+                                "alignment": "center"
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": { "text": "the City’s development vision is:" },
+                                "alignment": "center"
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": { "text": "“Santiago City 2030: ", "bold": true },
+                                "alignment": "center"
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "textGroup",
+                                "value": [
+                                    { "text": "R", "bold": true },
+                                    { "text": "esilient, " },
+                                    { "text": "I", "bold": true },
+                                    { "text": "nnovative, " },
+                                    { "text": "S", "bold": true },
+                                    { "text": "ustainable, and " },
+                                    { "text": "E", "bold": true },
+                                    { "text": "quitable " },
+                                    { "text": "C", "bold": true },
+                                    { "text": "ity" }
+                                ],
+                                "alignment": "center"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Mission",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "value": { "text": "In 2030, Santiago City is at the forefront with other progressive cities in the Philippines. With its sustained effort and compassionate commitment, the City is determined to RISE above social, economic, cultural, political and environmental challenges and threats. Championing resiliency, innovation, sustainability and equitability through:" }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "list",
+                                "value": [
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Mainstreaming ecologically-balanced development;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Advancing social inclusion and human development;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Accelerating economic development;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Balancing infrastructure development; and"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Promoting excellence in leadership and good governance"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Developmental Goals",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "value": { "text": "The development goals of the City are anchored on the basic principle of National Framework for Physical Planning 2001-2030 which highlights the following:"}
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "list",
+                                "value": [
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Food security"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Environmental stability and ecological integrity"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Rational urban development"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Spatial integration"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Equitable access to physical and natural resources"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Private-public sector partnership"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "People empowerment"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Recognition of the rights of Indigenous People"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Market orientation"
+                                        }
+                                    }
+                                ]
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "The same is consistent with the Sustainable Development Goals that seek to promote equality, mitigate climate change, and hopefully end poverty with the intention to leave no one behind by 2030 and relatively aligned with the AmBisyon 2040 of the current administration that aims to live a ”Matatag, Maginhawa at Panatag na Buhay” for every Filipino family."
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "With the City’s commitment to empowering every good Santiagueño, the state leans forward to making a difference through sustained integrity, honesty, empathy and consistency in good governance thus leaving no one behind."
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Developmental Objectives",
+                        "contents": [
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "Desiring to live a comfortable, resilient and secured life in a smart, safe and sustainable city, the city aims to:"
+                                }
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "1. Promote the general welfare through"
+                                }
+                            },
+                            {
+                                "type": "list",
+                                "value": [
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Human development & broaden social opportunities for people to enjoy a smart and healthy life;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Accelerating economic dynamism and competitiveness for people to enjoy a comfortable and secured life;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Strengthening institutional values and capacities for people to build greater trust and confidence to the government;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Providing an environment of peace conducive to the development process;"
+                                        }
+                                    }
+                                ]
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "2. Provide basic services and facilities through"
+                                }
+                            },
+                            {
+                                "type": "list",
+                                "value": [
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Promotion of agriculture, commerce, industry, and tourism through an aggressive and smart land use development and control;"
+                                        }
+                                    },
+                                    {
+                                        "type": "text",
+                                        "value": {
+                                            "text": "Ensuring sustainable environment amidst infrastructure development for people to enjoy a more attractive, eco-friendly, safe, and resilient built environment."
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Demographics and Location",
+        "sections": [
+            {
+                "title": "Demographic Profile",
+                "summary": "Shows who the city serves, how the population is changing, and what these trends mean for planning and services.",
+                "image": "iconProfileCard",
+                "cards": [
+                    {
+                        "title": "Population Count and Trend",
+                        "contents": [
+                            {
+                                "type": "textGroup",
+                                "value": [
+                                    {
+                                        "text": "Santiago City has demonstrated steady population growth, as evidenced by recent census data. Based on the "
+                                    },
+                                    {
+                                        "text": "2019 Community-Based Monitoring System (CBMS) ",
+                                        "bold": true
+                                    },
+                                    {
+                                        "text": "Census, the city's total population was recorded at "
+                                    },
+                                    {
+                                        "text": "140,430",
+                                        "bold": true
+                                    },
+                                    {
+                                        "text": ". This figure saw an increase of "
+                                    },
+                                    {
+                                        "text": "8,150 ",
+                                        "bold": true
+                                    },
+                                    {
+                                        "text": "in the "
+                                    },
+                                    {
+                                        "text": "2020 Census of Population and Housing (CPH) ",
+                                        "bold": true
+                                    },
+                                    {
+                                        "text": "conducted by the Philippine Statistics Authority (PSA), bringing the total to "
+                                    },
+                                    {
+                                        "text": "148,580.",
+                                        "bold": true
+                                    }
+                                ]
+                            },
+                            { "type": "space" },
+                            {
+                                "type": "text",
+                                "value": {
+                                    "text": "The city's household structure reflects its thriving community, with a total of 33,707 households and an average household size of 4.41. These figures underscore the city’s status as a growing urban hub in the region, highlighting its capacity to accommodate and sustain an increasing population."
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Historical Growth of Population,\n City of Santiago, 1939 to 2020",
+                        "contents": [
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                      { "type": "text", "value": { "text": "1939", "bold": true }},
+                                      { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "34,154" }}
+                                    ],
+                                    [
+                                      { "type": "text", "value": { "text": "Change:" }},
+                                      { "type": "text", "alignment": "right", "value": { "text": "+28,558", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1948", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "22,550" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "-11,604", "colorHex": "#ee6b6e", "colorText": "red" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1960", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "39,440" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+16,890", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1970", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "49,688" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+10,248", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1975", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "59,247" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+9,559", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1980", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "69,877" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+10,630", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1990", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "90,787" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+20,910", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "1995", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "98,542" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+7,755", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2000", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "110,531" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+11,989", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2007", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "126,244" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+15,713", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2010", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "132,804" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+6,560", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2015", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "134,830" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+2,026", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2017*", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "136,477" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+3,673", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2019**", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "140,430" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+3,953", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            },
+                            {
+                                "type": "table",
+                                "value": [
+                                    [
+                                        { "type": "text", "value": { "text": "2020", "bold": true }},
+                                        { "type": "text", "value": { "text": "" } }
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Population:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "148,580" }}
+                                    ],
+                                    [
+                                        { "type": "text", "value": { "text": "Change:" }},
+                                        { "type": "text", "alignment": "right", "value": { "text": "+8,150", "colorHex": "#35983B", "colorText": "green" }}
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]
+

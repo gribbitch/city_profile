@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>AtkinsonHyperlegibleNext-Bold.otf</string>
+		<string>AtkinsonHyperlegibleNext-BoldItalic.otf</string>
+		<string>AtkinsonHyperlegibleNext-Regular.otf</string>
+		<string>AtkinsonHyperlegibleNext-RegularItalic.otf</string>
+		<string>AtkinsonHyperlegibleNext-SemiBold.otf</string>
+		<string>AtkinsonHyperlegibleNext-SemiBoldItalic.otf</string>
+	</array>
+</dict>
+</plist>
